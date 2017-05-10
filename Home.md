@@ -1,0 +1,1 @@
+Documentación de instalación y uso del generador de APKs para apps de streaming.
